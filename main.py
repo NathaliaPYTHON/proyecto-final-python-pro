@@ -28,8 +28,13 @@ async def canciones(ctx, *, cancion: str):
         "llorar por que quien se murio": "la cancion es se acabo",
         "ay biene de frente la pantera mambo": "la cancion es la pantera mambo",
         "su mini mini a mi me ibnotiso": "la cancion el la villa",
-        "y pa que les duela yo sigo cantando": "la cancion es MLP de Yeison Jimenez",
+        "y pa que les duela yo sigo cantando": "la cancion es **MLP** de Yeison Jimenez",
         "jagger": "la cancion es moves like jagger",
+        "esa nena cuando baila me vuelve loco": "la cancion es hola",
+        "quiero que me digas q me quieres y que me vas a extraniar": "la cancion es acurrucar",
+        "curame transormame en un loco poco a poco": "la cancion es AMARRAME",
+        "como fue que me dejaste de amar,yo aun podia soportar tu tanta falata de querer": "la cancion es TU FALTA DE QUERER",
+        
     }
     cancion_lower = cancion.lower().strip()
     for letra, respuesta in lista_canciones.items():
